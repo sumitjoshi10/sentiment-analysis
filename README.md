@@ -50,18 +50,18 @@ The data was preprocessed, tokenized using **BERT Tokenizer**, and split into **
 
 ## 📸 Project Snapshots
 
-Architecture Design
+### Architecture Design
 
 ![Architecture Design](Snapshot/Architecture_Picture.png)  
 ---
 
-App Demo
+### App Demo
 
 ![App Demo](Snapshot//App.png)  
 ---
 
 
-🌐 Live Demo:  
+### 🌐 Live Demo:  
 👉 [Emotion Classifier App Deployed in HuggingFace](https://huggingface.co/spaces/Bhunte25/emotion-classifier)  
 
 👉 [Emotion Classifier App Deployed in Streamlit](https://emotion-classifier-5.streamlit.app/) 
